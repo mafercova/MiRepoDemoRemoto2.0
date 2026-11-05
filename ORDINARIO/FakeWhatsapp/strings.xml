@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">FakeWhatsApp</string>
+    <string name="auth_title">FakeWhatsApp</string>
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="sign_in">Iniciar sesión</string>
+    <string name="sign_up">Crear cuenta</string>
+    <string name="create_account">¿No tienes cuenta? Regístrate</string>
+    <string name="already_account">Ya tengo una cuenta</string>
+    <string name="forgot_password">Recuperar contraseña</string>
+    <string name="send_recovery">Enviar instrucciones</string>
+    <string name="sign_out">Cerrar sesión</string>
+    <string name="change_password">Cambiar contraseña</string>
+    <string name="new_password">Nueva contraseña</string>
+    <string name="confirm_new_password">Confirmar nueva contraseña</string>
+    <string name="demo_new_password">Nueva contraseña (simulación)</string>
+    <string name="demo_password_notice">Modo demostración: no cambia la contraseña real de Supabase.</string>
+</resources>
