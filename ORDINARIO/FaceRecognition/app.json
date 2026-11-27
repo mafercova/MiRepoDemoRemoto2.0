@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "FaceRecognition",
+    "slug": "FaceRecognition",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Permite usar la cámara para tomar una foto y detectar rostros."
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.mafer.facerecognition",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    }
+  }
+}
