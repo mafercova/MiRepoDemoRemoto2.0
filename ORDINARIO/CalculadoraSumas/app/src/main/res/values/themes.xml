@@ -1,0 +1,5 @@
+<resources>
+    <style name="Base.Theme.CalculadoraSumas" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.CalculadoraSumas" parent="Base.Theme.CalculadoraSumas" />
+</resources>

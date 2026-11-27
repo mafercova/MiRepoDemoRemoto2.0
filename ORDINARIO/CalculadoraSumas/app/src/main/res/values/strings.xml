@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Calculadora de sumas</string>
+    <string name="primer_numero">Primer número</string>
+    <string name="segundo_numero">Segundo número</string>
+    <string name="sumar">Sumar</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="resultado_vacio">Resultado: —</string>
+    <string name="resultado">Resultado: %1$s</string>
+    <string name="error_numeros">Ingresa dos números válidos</string>
+</resources>
