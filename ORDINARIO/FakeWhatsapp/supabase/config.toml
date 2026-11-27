@@ -1,0 +1,6 @@
+project_id = "nbpqidzphbbnliuxxqbq"
+
+[functions.fcm-notifications]
+# Supabase Database Webhooks no envía un JWT de usuario; el handler valida
+# el encabezado compartido x-webhook-secret antes de procesar el evento.
+verify_jwt = false
