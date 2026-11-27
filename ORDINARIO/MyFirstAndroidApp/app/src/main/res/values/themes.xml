@@ -1,0 +1,5 @@
+<resources>
+    <style name="Base.Theme.MyFirstAndroidApp" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.MyFirstAndroidApp" parent="Base.Theme.MyFirstAndroidApp" />
+</resources>
